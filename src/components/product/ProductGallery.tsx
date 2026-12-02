@@ -12,7 +12,7 @@ export function ProductGallery({ images, name }: { images: string[]; name: strin
 
   return (
     <div className="space-y-3">
-      <div className="relative aspect-square overflow-hidden rounded-[2rem] bg-[#f4efe8]">
+      <div className="relative mx-auto aspect-square w-full max-h-[42vh] overflow-hidden rounded-[2rem] bg-[#f4efe8] sm:max-h-none">
         <Image src={current} alt={name} fill unoptimized priority className="object-cover" />
       </div>
       {shots.length > 1 && (

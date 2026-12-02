@@ -121,7 +121,7 @@ export function CheckoutModal() {
           >
             <form
               onSubmit={handleSubmit(onValid)}
-              className="flex w-full max-w-lg max-h-[95vh] flex-col overflow-hidden rounded-t-3xl bg-white shadow-2xl sm:rounded-2xl animate-scale-in"
+              className="flex h-[95vh] w-full max-w-lg flex-col overflow-hidden rounded-t-3xl bg-white shadow-2xl sm:h-auto sm:max-h-[95vh] sm:rounded-2xl animate-scale-in"
             >
               <div className="sticky top-0 z-10 shrink-0 border-b border-gray-100 bg-white px-5 pb-4 pt-5">
                 <div className="flex items-center justify-between">
@@ -142,10 +142,8 @@ export function CheckoutModal() {
                 نموذج إتمام الطلب
               </div>
 
-              <div
-                className="flex-1 space-y-5 overflow-y-auto px-5 py-5 pb-8 [scroll-padding-bottom:7rem]"
-              >
-                <div className="space-y-3 rounded-xl bg-cream p-4">
+              <div className="min-h-0 flex-1 space-y-4 overflow-y-auto px-5 py-4 sm:space-y-5 sm:py-5">
+                <div className="space-y-3 rounded-xl bg-cream p-3 sm:p-4">
                   <h3 className="text-sm font-semibold text-gray-700">ملخص طلبك</h3>
                   {mainItems.map((item) => (
                     <div key={item.sku} className="flex items-center gap-3">
@@ -178,7 +176,7 @@ export function CheckoutModal() {
                   </p>
                 </div>
 
-                <div className="grid grid-cols-3 gap-2">
+                <div className="hidden grid-cols-3 gap-2 sm:grid">
                   {[
                     { icon: <Package className="h-4 w-4" />, label: isBeauty ? "علبة صيدلية" : "تغليف خاص" },
                     { icon: <Shield className="h-4 w-4" />, label: "دفع عند الاستلام" },
@@ -254,7 +252,7 @@ export function CheckoutModal() {
                 </div>
               </div>
 
-              <div className="sticky bottom-0 shrink-0 border-t border-gray-100 bg-white px-5 pt-3 pb-[max(12px,env(safe-area-inset-bottom))]">
+              <div className="shrink-0 border-t border-gray-100 bg-white px-5 pt-3 pb-[max(12px,env(safe-area-inset-bottom))]">
                 <Button type="submit" size="lg" className="min-h-[44px] w-full text-base" disabled={isSubmitting || mixedCurrency}>
                   تأكيد الطلب · {formatPrice(total, "ar", currency)}
                 </Button>

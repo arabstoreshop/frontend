@@ -21,7 +21,7 @@ export function BeautyLanding({ product, lang = "ar" }: { product: Product; lang
   return (
     <div className="bg-[#fbf7f2]">
       <MarketSync line="beauty" />
-      <div className="mx-auto max-w-6xl px-4 py-8 sm:px-6 sm:py-12">
+      <div className="mx-auto max-w-6xl px-4 py-8 pb-28 sm:px-6 sm:py-12 md:pb-12">
         <p className="mb-4 text-xs font-bold tracking-[0.25em] text-[#c9a27a]">NASEEM BEAUTY · المغرب</p>
 
         <div className="grid grid-cols-1 items-start gap-10 lg:grid-cols-2 lg:gap-14">
@@ -52,7 +52,7 @@ export function BeautyLanding({ product, lang = "ar" }: { product: Product; lang
                 </li>
               ))}
             </ul>
-            <div id="buy" className="rounded-3xl border border-[#e8d8c4] bg-white p-5 shadow-sm sm:p-6 mb-24 md:mb-0">
+            <div id="buy" className="rounded-3xl border border-[#e8d8c4] bg-white p-5 shadow-sm sm:p-6">
               <p className="mb-4 text-sm font-bold text-gray-900">199 / 279 / 388 د.م. · الأكثر طلباً: جوج</p>
               <OfferSelector product={product} />
             </div>
